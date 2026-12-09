@@ -5,7 +5,7 @@
 | 上流 | [Stephane-D/SGDK](https://github.com/Stephane-D/SGDK) |
 | 上流基準 | `ef9292c`（`v2.11`） |
 | 既定ブランチ | `akiyan` |
-| 独自コミット | `a6ea53d` xgm2tool: keep the loop point of an XGM written by another tool |
+| 独自コミット | [`05fe69c`](https://github.com/akiyan/SGDK/commit/05fe69c1d2087909fd7acb736324bbfb70e69fb2) XGM2 の外部ツール由来ループを保持 · [`ed109b9`](https://github.com/akiyan/SGDK/commit/ed109b9881716a015fe718fbf88e1f7fd009f767) XGM Player の XGM2 対応 |
 
 ## xgm2tool：他のツールが書いた XGM のループ点を残す
 
